@@ -10,8 +10,11 @@ app.use(express.json());
 // Routes
 const authRoutes = require('./routes/auth');
 const courseRoutes = require('./routes/courses');
+const studentRoutes = require('./routes/student');
+
 app.use('/api/auth', authRoutes);
 app.use('/api/courses', courseRoutes);
+app.use('/api/student', studentRoutes);
 
 const PORT = process.env.PORT || 5000;
 const { MongoMemoryServer } = require('mongodb-memory-server');

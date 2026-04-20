@@ -6,6 +6,7 @@ const courseSchema = new mongoose.Schema({
   language: { type: String, enum: ['Python', 'Java', 'JavaScript', 'HTML & CSS'], required: true },
   difficulty: { type: String, enum: ['Beginner', 'Intermediate', 'Advanced'], required: true },
   is_published: { type: Boolean, default: false },
+  enrolled_count: { type: Number, default: 0 },
   created_at: { type: Date, default: Date.now }
 });
 
